@@ -1,15 +1,6 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Productos - Pearl Drums</title>
-  <link rel="stylesheet" href="styles.css">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
-</head>
-<body>
-
+<?php
+include_once("../componentes/header.php");
+?>
 <!-- Header -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
   <div class="container-fluid">
@@ -33,7 +24,7 @@
 <section id="productos" class="py-5 bg-light">
   <div class="container">
     <h2 class="text-center bg-dark text-white py-3 mb-4">PRODUCTOS</h2>
-    
+
     <div class="row g-4">
       <!-- Producto 1 -->
       <div class="col-12 col-md-6 col-lg-4">
@@ -98,14 +89,6 @@
   </div>
 </section>
 
-
-
-<!-- Footer -->
-<footer class="bg-dark text-white text-center py-4">
-    <img src="imgs/Pearl_drum_logo.png" width="100" alt="Logo">
-    <p class="mb-0">Pearl Drums © 2025 - La mejor razón para tocar batería.</p>
-  </footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
-</body>
-</html>
+<?php
+include_once("../componentes/footer.php");
+?>
