@@ -7,7 +7,7 @@ include_once("../componentes/header.php");
     <!-- Producto principal -->
     <div class="row align-items-center mb-5">
       <div class="col-md-6 text-center mb-4 mb-md-0">
-        <img src="imgs/singleproduct.jpg" alt="Batería Roadshow Pearl" class="img-fluid rounded shadow">
+        <img src="../imgs/singleproduct.jpg" alt="Batería Roadshow Pearl" class="img-fluid rounded shadow">
       </div>
       <div class="col-md-6 text-center text-md-start">
         <h2 class="mb-3">BATERÍA ROADSHOW PEARL</h2>
@@ -19,13 +19,13 @@ include_once("../componentes/header.php");
     <!-- Galería secundaria -->
     <div class="row justify-content-center mb-5">
       <div class="col-6 col-sm-4 col-md-3 mb-3">
-        <img src="imgs/singleproduct2.jpg" alt="Imagen adicional 1" class="img-fluid rounded">
+        <img src="../imgs/singleproduct2.jpg" alt="Imagen adicional 1" class="img-fluid rounded">
       </div>
       <div class="col-6 col-sm-4 col-md-3 mb-3">
-        <img src="imgs/singleproduct3.jpg" alt="Imagen adicional 2" class="img-fluid rounded">
+        <img src="../imgs/singleproduct3.jpg" alt="Imagen adicional 2" class="img-fluid rounded">
       </div>
       <div class="col-6 col-sm-4 col-md-3 mb-3">
-        <img src="imgs/singleproduct4.jpg" alt="Imagen adicional 3" class="img-fluid rounded">
+        <img src="../imgs/singleproduct4.jpg" alt="Imagen adicional 3" class="img-fluid rounded">
       </div>
     </div>
 

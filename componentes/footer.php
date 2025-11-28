@@ -1,5 +1,5 @@
 <footer class="bg-dark text-white text-center py-4">
-  <img src="imgs/Pearl_drum_logo.png" width="100" alt="Logo">
+  <img src="../imgs/Pearl_drum_logo.png" width="100" alt="Logo">
   <p class="mb-0">Pearl Drums © 2025 - La mejor razón para tocar batería.</p>
 </footer>
 

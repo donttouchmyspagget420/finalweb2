@@ -4,42 +4,42 @@ include_once("../componentes/header.php");
 <!-- CONTENIDO PRINCIPAL -->
 <main class="flex-grow-1 py-5">
   <section id="contacto" class="container">
-    <h2 class="text-center mb-4">CONTACTO</h2>
+    <h2 class="text-center mb-4">Crea una nueva cuenta</h2>
     <form>
       <div class="row g-3 mb-3">
         <div class="col-md-6">
           <input
             type="text"
             class="form-control"
-            placeholder="Nombre"
+            placeholder="Nombre completo(p.e: Amangeldiuly Madi)"
             required />
         </div>
         <div class="col-md-6">
           <input
             type="text"
             class="form-control"
-            placeholder="Apellido"
+            placeholder="Correo electronico(p.e: ejemplo69@gmail.com)"
             required />
         </div>
         <div class="col-md-6">
           <input
             type="text"
             class="form-control"
-            placeholder="Dirección"
+            placeholder="Dirección(p.e: casa de tu mama)"
             required />
         </div>
         <div class="col-md-6">
           <input
             type="text"
             class="form-control"
-            placeholder="Ciudad"
+            placeholder="Ciudad(p.e: La plata)"
             required />
         </div>
         <div class="col-md-6">
           <input
             type="text"
             class="form-control"
-            placeholder="País"
+            placeholder="País(p.e: Argentina)"
             required />
         </div>
         <div class="col-md-6">
@@ -47,6 +47,20 @@ include_once("../componentes/header.php");
             type="date"
             class="form-control"
             required />
+        </div>
+        <div class="col-md-6">
+          <input
+            type="text"
+            class="form-control"
+            required
+            placeholder="Clave" />
+        </div>
+        <div class="col-md-6">
+          <input
+            type="text"
+            class="form-control"
+            required
+            placeholder="Repetir Clave" />
         </div>
         <div class="col-12">
           <select class="form-select" required>
@@ -56,16 +70,9 @@ include_once("../componentes/header.php");
             <option value="otro">Otro</option>
           </select>
         </div>
-        <div class="col-12">
-          <textarea
-            class="form-control"
-            rows="5"
-            placeholder="Escribí tu comentario..."
-            required></textarea>
-        </div>
       </div>
       <div class="text-center">
-        <button type="submit" class="btn btn-dark px-5">Enviar</button>
+        <button type="submit" class="btn btn-dark px-5">Crear</button>
       </div>
     </form>
   </section>
