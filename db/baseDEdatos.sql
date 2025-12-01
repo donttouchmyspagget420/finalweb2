@@ -28,7 +28,7 @@ CREATE TABLE IF NOT EXISTS `usuarios`(
   `ciudad` VARCHAR(255) NOT NULL,
   `pais` VARCHAR(255) NOT NULL,
   `genero` ENUM('masculino','femenino','otro') NOT NULL,
-  `edad` INT NOT NULL,
+  `postal` VARCHAR(255) NOT NULL,
   `id_rol` INT,
   FOREIGN KEY(`id_rol`) REFERENCES `roles`(`id_rol`)
 )
