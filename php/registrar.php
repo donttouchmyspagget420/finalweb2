@@ -23,7 +23,8 @@ if ($clave !== $clave_repetido) {
 
 $hash = password_hash($clave, PASSWORD_DEFAULT);
 
-$resulto = $con->prepare("INSERT INTO usuarios(correo, nombre, clave, direccion, ciudad, pais, genero, postal, id_rol) VALUES (?,?,?,?,?,?,?,?,1)");
+$consulta = "INSERT INTO usuarios(correo, nombre, clave, direccion, ciudad, pais, genero, postal, id_rol) VALUES (?,?,?,?,?,?,?,?,1)";
+$resulto = $con->prepare($consulta);
 
 $resulto->bind_param(
   "ssssssss",
@@ -40,3 +41,4 @@ $resulto->bind_param(
 $resulto->execute();
 $resulto->close();
 header("Location: ../paginas/registrarse.php");
+die;
