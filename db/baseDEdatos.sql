@@ -43,9 +43,7 @@ CREATE TABLE IF NOT EXISTS `productos`(
   `descripcion` TEXT NULL,
   `cantidad` INT NOT NULL DEFAULT 0,
   `imagen` VARCHAR(255) NULL,
-  `precio` INT NOT NULL,
-  `id_usuario` INT,
-  FOREIGN KEY(`id_usuario`) REFERENCES `usuarios`(`id_usuario`)
+  `precio` INT NOT NULL
 )
 ENGINE = InnoDB;
 

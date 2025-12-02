@@ -20,11 +20,12 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav ms-auto">
+            <?php
+            include_once("../php/correo_dropdown.php");
+            ?>
             <li class="nav-item"><a class="nav-link" href="../paginas/main.php">Home</a></li>
             <li class="nav-item"><a class="nav-link" href="../paginas/productos.php">Productos</a></li>
             <li class="nav-item"><a class="nav-link" href="../paginas/single product.php">Single Product</a></li>
-            <li class="nav-item"><a class="nav-link" href="../paginas/registrarse.php">Registrarse</a></li>
-            <li class="nav-item"><a class="nav-link" href="../paginas/acceder.php">Acceder</a></li>
           </ul>
         </div>
       </div>

@@ -12,7 +12,7 @@ $clave = $_POST['clave'];
 $hash;
 $id;
 
-$consulta = "SELECT id_usuario,clave FROM usuarios WHERE correo = ?";
+$consulta = "SELECT clave FROM usuarios WHERE correo = ?";
 
 $resulto = $con->prepare($consulta);
 
@@ -24,7 +24,7 @@ if (!($resulto->execute())) {
   die;
 }
 
-$resulto->bind_result($id, $hash);
+$resulto->bind_result($hash);
 $resulto->fetch();
 
 
@@ -34,7 +34,7 @@ if (!(password_verify($clave, $hash))) {
   die;
 }
 
-$_SESSION["id"] = $id;
+$_SESSION['correo'] = $correo;
 $resulto->close();
 
 header("Location: ../paginas/acceder.php?msg=success");

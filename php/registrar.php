@@ -1,4 +1,5 @@
 <?php
+session_start();
 include_once("../componentes/conf/conf.php");
 
 if (!isset($_POST['nombre'], $_POST['correo'], $_POST['direccion'], $_POST['ciudad'], $_POST['pais'], $_POST['postal'], $_POST['clave'], $_POST['repetido'], $_POST['genero'])) {
@@ -41,4 +42,7 @@ $resulto->bind_param(
 $resulto->execute();
 $resulto->close();
 header("Location: ../paginas/registrarse.php");
+
+$_SESSION['correo'] = $correo;
+
 die;
