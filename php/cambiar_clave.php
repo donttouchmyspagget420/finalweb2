@@ -24,6 +24,8 @@ $resulto->execute();
 $resulto->bind_result($hash);
 $resulto->fetch();
 
+$resulto->close();
+
 if (!(password_verify($pasado, $hash))) {
   header("Location: ../componentes/cambiar_clave_front.php");
   die;
@@ -31,7 +33,7 @@ if (!(password_verify($pasado, $hash))) {
 
 $hash = password_hash($futuro, PASSWORD_DEFAULT);
 
-$consulta = "UPDATE usuarios SET clave=? WHERE correo = ?";
+$consulta = "UPDATE usuarios SET clave = ? WHERE correo = ?";
 $resulto = $con->prepare($consulta);
 
 $resulto->bind_param("ss", $hash, $correo);

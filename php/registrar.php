@@ -22,7 +22,9 @@ if ($clave !== $clave_repetido) {
   die;
 }
 
-$hash = password_hash($clave, PASSWORD_DEFAULT);
+$clave = password_hash($clave, PASSWORD_DEFAULT);
+$postal = password_hash($postal, PASSWORD_DEFAULT);
+$direccion = password_hash($direccion, PASSWORD_DEFAULT);
 
 $consulta = "INSERT INTO usuarios(correo, nombre, clave, direccion, ciudad, pais, genero, postal, id_rol) VALUES (?,?,?,?,?,?,?,?,1)";
 $resulto = $con->prepare($consulta);
@@ -31,7 +33,7 @@ $resulto->bind_param(
   "ssssssss",
   $correo,
   $nombre,
-  $hash,
+  $clave,
   $direccion,
   $ciudad,
   $pais,

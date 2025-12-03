@@ -33,19 +33,19 @@ include_once("../componentes/header.php");
       <img src="../imgs/r2suspension.jpg" alt="Suspensión R2" class="img-fluid rounded mb-3" />
       <h5 class="fw-bold">SUSPENSIÓN R2</h5>
       <p class="small text-uppercase mb-2">Suspensión totalmente equilibrada y unificada</p>
-      <button class="btn btn-sm btn-dark">Ver más</button>
+      <a class="btn btn-sm btn-dark" href="./single product.php?id=2">Ver más</a>
     </div>
     <div class="col-md-4 text-center">
       <img src="../imgs/exportbateria.jpg" alt="Serie Export" class="img-fluid rounded mb-3" />
       <h5 class="fw-bold">SERIE EXPORT</h5>
       <p class="small text-uppercase mb-2">Nuevos colores para la serie Export</p>
-      <button class="btn btn-sm btn-dark">Ver más</button>
+      <a class="btn btn-sm btn-dark" href="./single product.php?id=3">Ver más</a>
     </div>
     <div class="col-md-4 text-center">
       <img src="../imgs/toms.jpg" alt="Soporte de Toms" class="img-fluid rounded mb-3" />
       <h5 class="fw-bold">SOPORTE DE TOMS</h5>
       <p class="small text-uppercase mb-2">Toms inteligentes y aprueba de fallos</p>
-      <button class="btn btn-sm btn-dark">Ver más</button>
+      <a class="btn btn-sm btn-dark" href="./single product.php?id=4">Ver más</a>
     </div>
   </div>
 </section>
