@@ -28,3 +28,9 @@ if ($nombre == null) {
 }
 
 $resulto->close();
+
+$nombre = htmlspecialchars($nombre);
+$descripcion = htmlspecialchars($descripcion);
+$cantidad = htmlspecialchars($cabtidad);
+$imagen = htmlspecialchars($imagen);
+$precio = htmlspecialchars($precio);

@@ -11,7 +11,7 @@ include_once("../php/producto.php");
     <div class="row align-items-center mb-5">
       <div class="col-md-6 text-center mb-4 mb-md-0">
         <?php
-        echo "<img src='$imagen' alt='producto' class='img-fluid rounded shadow'>";
+        echo "<img src='$imagen' alt='$nombre' class='img-fluid rounded shadow'>";
         ?>
       </div>
       <div class="col-md-6 text-center text-md-start">
