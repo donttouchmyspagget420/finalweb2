@@ -43,9 +43,9 @@ DROP TABLE IF EXISTS `productos`;
 CREATE TABLE IF NOT EXISTS `productos`(
   `id_producto` INT PRIMARY KEY AUTO_INCREMENT,
   `nombre` VARCHAR(60) NOT NULL,
-  `descripcion` TEXT NULL,
+  `descripcion` TEXT NOT NULL,
   `cantidad` INT NOT NULL DEFAULT 0,
-  `imagen` VARCHAR(255) NULL,
+  `imagen` VARCHAR(255) NOT NULL,
   `precio` INT NOT NULL
 )
 ENGINE = InnoDB;
@@ -71,7 +71,7 @@ CREATE TABLE IF NOT EXISTS `comentarios`(
   `id_comentario` INT PRIMARY KEY AUTO_INCREMENT,
   `id_usuario` INT,
   `id_producto` INT,
-  `clasificacion` TINYINT CHECK(`clasificacion` >= 1 AND `clasificacion` <= 5),
+  `clasificacion` TINYINT CHECK(`clasificacion` >= 1 AND `clasificacion` <= 5) NOT NULL,
   `comentario` TEXT NULL,
   FOREIGN KEY(`id_usuario`) REFERENCES `usuarios`(`id_usuario`),
   FOREIGN KEY(`id_producto`) REFERENCES `productos`(`id_producto`)

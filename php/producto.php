@@ -31,6 +31,6 @@ $resulto->close();
 
 $nombre = htmlspecialchars($nombre);
 $descripcion = htmlspecialchars($descripcion);
-$cantidad = htmlspecialchars($cabtidad);
+$cantidad = htmlspecialchars($cantidad);
 $imagen = htmlspecialchars($imagen);
 $precio = htmlspecialchars($precio);
