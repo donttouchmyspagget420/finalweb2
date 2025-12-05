@@ -40,7 +40,7 @@ include_once("../php/producto.php");
     <div class="container pt-5">
       <h3>COMENTARIOS</h3>
 
-      <form action="../php/agregar_commentario.php" method="post">
+      <form action="../php/agregar_comentario.php" method="post">
         <input type="hidden" value="<?php echo $id ?>" name="id_producto">
         <div class="container flex">
           <input class="visually-hidden" type="radio" id="1" name="clasificacion" value="1" required><label for="1">*</label>
@@ -58,7 +58,7 @@ include_once("../php/producto.php");
       </form>
 
       <?php
-      include_once("../php/mostrar_comentarios.php");
+      include_once("../php/mostrar_comentario.php");
       ?>
     </div>
   </section>

@@ -7,7 +7,7 @@ if ($_SESSION['correo'] == null) {
   die;
 }
 
-if (!(isset($_POST['califaccion'], $_POST['comentario'], $_POST['id_producto']))) {
+if (!(isset($_POST['clasificacion'], $_POST['comentario'], $_POST['id_producto']))) {
   header("Location: ../paginas/single product.php");
   die;
 }
@@ -15,7 +15,7 @@ if (!(isset($_POST['califaccion'], $_POST['comentario'], $_POST['id_producto']))
 $correo = $_SESSION['correo'];
 $clasificacion = $_POST['clasificacion'];
 $comentario = $_POST['comentario'];
-$id_producto = $_POST['id_producto '];
+$id_producto = $_POST['id_producto'];
 $id_usuario;
 
 $consulta = "SELECT id_usuario FROM usuarios WHERE correo = ?";
@@ -41,3 +41,6 @@ $resulto->bind_param("iiis", $id_usuario, $id_producto, $clasificacion, $comenta
 $resulto->execute();
 
 $resulto->close();
+
+header("Location: ../paginas/single product.php");
+die;
