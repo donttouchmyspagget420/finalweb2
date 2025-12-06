@@ -1,6 +1,33 @@
 <?php
 include_once("../componentes/header.php");
 ?>
+
+<?php
+if (isset($_GET['msg'])) {
+  $msg = $_GET['msg'];
+  if (strcmp($msg, "todos cajas son obligatorios") === 0) {
+    echo "<div class='alert alert-warning' role='alert'>
+    $msg
+</div>";
+  }
+  if (strcmp($msg, "lograste a agregar un comentario") === 0) {
+    echo "<div class='alert alert-success' role='alert'>
+    $msg
+</div>";
+  }
+  if (strcmp($msg, "este producto no existe") === 0) {
+    echo "<div class='alert alert-warning' role='alert'>
+    $msg
+</div>";
+  }
+  if (strcmp($msg, "") === 0) {
+    echo "<div class='alert alert-warning' role='alert'>
+    $msg
+</div>";
+  }
+}
+?>
+
 <!-- CONTENIDO PRINCIPAL -->
 <?php
 include_once("../php/producto.php");

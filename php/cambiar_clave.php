@@ -5,7 +5,7 @@ include_once("../componentes/conf/conf.php");
 $correo = $_SESSION['correo'];
 
 if (!(isset($_POST['pasado'], $_POST['futuro']))) {
-  header("Location: ../paginas/main.php");
+  header("Location: ../paginas/main.php?msg=todos cajas son obligatarios");
   die;
 }
 
@@ -27,7 +27,7 @@ $resulto->fetch();
 $resulto->close();
 
 if (!(password_verify($pasado, $hash))) {
-  header("Location: ../componentes/cambiar_clave_front.php");
+  header("Location: ../componentes/cambiar_clave_front.php?msg=clave is incorrecto");
   die;
 }
 
@@ -41,5 +41,5 @@ $resulto->bind_param("ss", $hash, $correo);
 $resulto->execute();
 $resulto->close();
 
-header("Location: ../paginas/main.php");
+header("Location: ../paginas/main.php?msg=lograste a cambiar la clave");
 die;

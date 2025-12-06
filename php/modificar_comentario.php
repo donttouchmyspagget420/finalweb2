@@ -2,7 +2,7 @@
 include_once("../componentes/conf/conf.php");
 
 if (!(isset($_POST['id_comentario'], $_POST['clasificacion'], $_POST['comentario']))) {
-  header("Location: ../paginas/single product.php");
+  header("Location: ../paginas/single product.php?msg=todos cajas son obligatorios");
   die;
 }
 

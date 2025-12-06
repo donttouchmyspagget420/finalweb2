@@ -4,7 +4,7 @@ session_start();
 include_once("../componentes/conf/conf.php");
 
 if (!(isset($_GET['id']))) {
-  header("Location: ../paginas/single product.php?msg=failure");
+  header("Location: ../paginas/single product.php?msg=este producto no existe");
   die;
 }
 
@@ -32,7 +32,7 @@ $resulto->fetch();
 $resulto->close();
 
 if ($tarjeta == null) {
-  header("Location: ../paginas/agregar_tarjeta_front.php?id=$id_producto");
+  header("Location: ../paginas/agregar_tarjeta_front.php");
   die;
 }
 
@@ -84,5 +84,5 @@ $resulto->execute();
 
 $resulto->close();
 
-header("Location: ../paginas/gracias.php");
+header("Location: ../paginas/gracias.php?msg=gracias por tu compra");
 die;

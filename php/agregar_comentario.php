@@ -3,12 +3,12 @@ session_start();
 include_once("../componentes/conf/conf.php");
 
 if ($_SESSION['correo'] == null) {
-  header("Location: ../paginas/registrarse.php");
+  header("Location: ../paginas/registrarse.php?msg=tenes que tener cuenta para escribir un comentario");
   die;
 }
 
 if (!(isset($_POST['clasificacion'], $_POST['comentario'], $_POST['id_producto']))) {
-  header("Location: ../paginas/single product.php");
+  header("Location: ../paginas/single product.php?msg=todos cajas son obligatorios");
   die;
 }
 
@@ -42,5 +42,5 @@ $resulto->execute();
 
 $resulto->close();
 
-header("Location: ../paginas/single product.php");
+header("Location: ../paginas/single product.php?msg=lograste a agregar un comentario");
 die;

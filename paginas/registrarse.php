@@ -1,6 +1,37 @@
 <?php
 include_once("../componentes/header.php");
 ?>
+
+<?php
+if (isset($_GET['msg'])) {
+  $msg = $_GET['msg'];
+  if (strcmp($msg, "tenes que tener cuenta para escribir un comentario") === 0) {
+    echo "<div class='alert alert-dark' role='alert'>
+    $msg
+</div>";
+  }
+  if (strcmp($msg, "hay que ingresar para comprarlo") === 0) {
+    echo "<div class='alert alert-dark' role='alert'>
+    $msg
+</div>";
+  }
+  if (strcmp($msg, "todos cajas son obligatorios") === 0) {
+    echo "<div class='alert alert-warning' role='alert'>
+    $msg
+</div>";
+  }
+  if (strcmp($msg, "claves deben ser los mismos") === 0) {
+    echo "<div class='alert alert-warning' role='alert'>
+    $msg
+</div>";
+  }
+  if (strcmp($msg, "lograste a crear una nueva cuenta") === 0) {
+    echo "<div class='alert alert-success' role='alert'>
+    $msg
+</div>";
+  }
+?>
+
 <!-- CONTENIDO PRINCIPAL -->
 <main class="flex-grow-1 py-5">
   <section id="contacto" class="container">
@@ -18,7 +49,7 @@ include_once("../componentes/header.php");
         <div class="col-md-6">
           <input
             name="correo"
-            type="text"
+            type="email"
             class="form-control"
             placeholder="Correo electronico(p.e: ejemplo69@gmail.com)"
             required />
@@ -58,7 +89,7 @@ include_once("../componentes/header.php");
         <div class="col-md-6">
           <input
             name="clave"
-            type="text"
+            type="password"
             class="form-control"
             required
             placeholder="Clave" />
@@ -66,7 +97,7 @@ include_once("../componentes/header.php");
         <div class="col-md-6">
           <input
             name="repetido"
-            type="text"
+            type="password"
             class="form-control"
             required
             placeholder="Repetir Clave" />

@@ -1,6 +1,21 @@
 <?php
 include_once("../componentes/header.php");
 ?>
+<?php
+if (isset($_GET['msg'])) {
+  $msg = $_GET['msg'];
+  if (strcmp($msg, "todos cajas son obligatorios") === 0) {
+    echo "<div class='alert alert-warning' role='alert'>
+    $msg
+</div>";
+  }
+  if (strcmp($msg, "lograste a agregar una tarjeta") === 0) {
+    echo "<div class='alert alert-success' role='alert'>
+    $msg
+</div>";
+  }
+}
+?>
 
 <main class="flex-grow-1 py-5">
   <section id="contacto" class="container">

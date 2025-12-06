@@ -2,7 +2,7 @@
 include_once("../componentes/conf/conf.php");
 
 if (!(isset($_GET['id']))) {
-  header("Location: ../paginas/productos.php");
+  header("Location: ../paginas/productos.php?msg=no hay este producto");
   die;
 }
 
@@ -18,5 +18,5 @@ $resulto->execute();
 
 $resulto->close();
 
-header("Location: ../paginas/productos.php");
+header("Location: ../paginas/productos.php?msg=lograste a eliminar el producto");
 die;

@@ -1,6 +1,28 @@
 <?php
 include_once("../componentes/header.php");
 ?>
+
+<?php
+if (isset($_GET['msg'])) {
+  $msg = $_GET['msg'];
+  if (strcmp($msg, "todos cajas son obligatarios") === 0) {
+    echo "<div class='alert alert-warning' role='alert'>
+    $msg
+</div>";
+  }
+  if (strcmp($msg, "lograste a cambiar la clave") === 0) {
+    echo "<div class='alert alert-success' role='alert'>
+    $msg
+</div>";
+  }
+  if (strcmp($msg, "lograste a eliminar tu cuenta") === 0) {
+    echo "<div class='alert alert-success' role='alert'>
+    $msg
+</div>";
+  }
+}
+?>
+
 <section id="home" class="text-center p-5 bg-dark text-white">
   <img src="../imgs/banner.jpg" class="img-fluid" alt="Banner">
 </section>

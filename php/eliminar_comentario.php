@@ -2,7 +2,7 @@
 include_once("../componentes/conf/conf.php");
 
 if (!(isset($_GET['id_comentario'], $_GET['id_producto']))) {
-  header("Location: ../paginas/single product.php");
+  header("Location: ../paginas/single product.php?msg=todos cajas son obligatorios");
   die;
 }
 

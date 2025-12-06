@@ -3,7 +3,7 @@ session_start();
 include_once("../componentes/conf/conf.php");
 
 if (!(isset($_POST['numero'], $_POST['codigo'], $_POST['fecha']))) {
-  header("Location: ../paginas/agregar_tarjeta_front.php?msg=failure");
+  header("Location: ../paginas/agregar_tarjeta_front.php?msg=todos cajas son obligatorios");
   die;
 }
 
@@ -21,5 +21,5 @@ $resulto->bind_param("ssss", $numero, $codigo, $fecha, $correo);
 $resulto->execute();
 $resulto->close();
 
-header("Location: ../paginas/agregar_tarjeta_front.php?msg=success");
+header("Location: ../paginas/agregar_tarjeta_front.php?msg=lograste a agregar una tarjeta");
 die;

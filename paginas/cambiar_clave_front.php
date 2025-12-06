@@ -1,5 +1,17 @@
 <?php
 include_once("../componentes/header.php") ?>
+
+<?php
+if (isset($_GET['msg'])) {
+  $msg = $_GET['msg'];
+  if (strcmp($msg, "clave is incorrecto") === 0) {
+    echo "<div class='alert alert-danger' role='alert'>
+    $msg
+</div>";
+  }
+}
+?>
+
 <main class="flex-grow-1 py-5">
   <section id="contacto" class="container">
     <h2 class="text-center mb-4">Cambiar tu clave</h2>

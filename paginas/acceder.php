@@ -1,6 +1,33 @@
 <?php
 include_once("../componentes/header.php");
 ?>
+
+<?php
+if (isset($_GET['msg'])) {
+  $msg = $_GET['msg'];
+  if (strcmp($msg, "correo y clave son obligatarios") === 0) {
+    echo "<div class='alert alert-warning' role='alert'>
+    $msg
+</div>";
+  }
+  if (strcmp($msg, "no hay este usuario") === 0) {
+    echo "<div class='alert alert-warning' role='alert'>
+    $msg
+</div>";
+  }
+  if (strcmp($msg, "clave es incorrecto") === 0) {
+    echo "<div class='alert alert-warning' role='alert'>
+    $msg
+</div>";
+  }
+  if (strcmp($msg, "lograste a acceder a tu cuenta") === 0) {
+    echo "<div class='alert alert-success' role='alert'>
+    $msg
+</div>";
+  }
+}
+?>
+
 <!-- CONTENIDO PRINCIPAL -->
 <main class="flex-grow-1 py-5">
   <section id="contacto" class="container">
@@ -18,7 +45,7 @@ include_once("../componentes/header.php");
         <div class="col-12">
           <input
             name="clave"
-            type="text"
+            type="password"
             class="form-control"
             placeholder="Clave"
             required />

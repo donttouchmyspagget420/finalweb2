@@ -3,7 +3,7 @@ session_start();
 include_once("../componentes/conf/conf.php");
 
 if (!isset($_POST['nombre'], $_POST['correo'], $_POST['direccion'], $_POST['ciudad'], $_POST['pais'], $_POST['postal'], $_POST['clave'], $_POST['repetido'], $_POST['genero'])) {
-  header("Location: ../paginas/registrarse.php?msg=algo mal parecio");
+  header("Location: ../paginas/registrarse.php?msg=todos cajas son obligatorios");
   die;
 }
 
@@ -43,7 +43,7 @@ $resulto->bind_param(
 
 $resulto->execute();
 $resulto->close();
-header("Location: ../paginas/registrarse.php");
+header("Location: ../paginas/registrarse.php?msg=lograste a crear una nueva cuenta");
 
 $_SESSION['correo'] = $correo;
 

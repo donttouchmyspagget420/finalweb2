@@ -12,3 +12,6 @@ $resulto->bind_param("s", $correo);
 $resulto->execute();
 $resulto->close();
 include_once("./quitar_cuenta.php");
+
+header("Location: ../paginas/main.php?msg=lograste a eliminar tu cuenta");
+die;

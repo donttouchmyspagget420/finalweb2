@@ -3,7 +3,7 @@ session_start();
 include_once("../componentes/conf/conf.php");
 
 if (!isset($_POST['correo'], $_POST['clave'])) {
-  header("Location: ../paginas/acceder.php?msg=no hay bastante variables");
+  header("Location: ../paginas/acceder.php?msg=correo y clave son obligatarios");
   die;
 }
 
@@ -18,15 +18,17 @@ $resulto = $con->prepare($consulta);
 
 $resulto->bind_param("s", $correo);
 
-if (!($resulto->execute())) {
-  header("Location: ../paginas/acceder.php?msg=no hay este usuario");
-  $resulto->close();
-  die;
-}
+$resulto->execute();
+
 
 $resulto->bind_result($hash);
 $resulto->fetch();
 
+if ($hash == null) {
+  header("Location: ../paginas/acceder.php?msg=no hay este usuario");
+  $resulto->close();
+  die;
+}
 
 if (!(password_verify($clave, $hash))) {
   header("Location: ../paginas/acceder.php?msg=clave es incorrecto");
@@ -37,5 +39,5 @@ if (!(password_verify($clave, $hash))) {
 $_SESSION['correo'] = $correo;
 $resulto->close();
 
-header("Location: ../paginas/acceder.php?msg=success");
+header("Location: ../paginas/acceder.php?msg=lograste a acceder a tu cuenta");
 die;
