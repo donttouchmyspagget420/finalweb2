@@ -20,7 +20,7 @@ if (isset($_GET['msg'])) {
         <div class="col-12">
           <input
             name="pasado"
-            type="text"
+            type="password"
             class="form-control"
             placeholder="Ingrese tu clave"
             required />
@@ -28,7 +28,7 @@ if (isset($_GET['msg'])) {
         <div class="col-12">
           <input
             name="futuro"
-            type="text"
+            type="password"
             class="form-control"
             placeholder="Ingrese tu clave nueva"
             required />

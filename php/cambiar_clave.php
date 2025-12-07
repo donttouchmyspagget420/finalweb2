@@ -27,7 +27,7 @@ $resulto->fetch();
 $resulto->close();
 
 if (!(password_verify($pasado, $hash))) {
-  header("Location: ../componentes/cambiar_clave_front.php?msg=clave is incorrecto");
+  header("Location: ../paginas/cambiar_clave_front.php?msg=clave is incorrecto");
   die;
 }
 

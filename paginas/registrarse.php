@@ -30,6 +30,7 @@ if (isset($_GET['msg'])) {
     $msg
 </div>";
   }
+}
 ?>
 
 <!-- CONTENIDO PRINCIPAL -->
