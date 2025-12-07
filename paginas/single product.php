@@ -45,7 +45,7 @@ include_once("../php/producto.php");
         <?php
         echo "
         <h2 class='mb-3'>$nombre</h2>
-        <p class='text-primary fs-4 mb-3'>$cantidad quedo</p>
+        <p class='text-primary fs-4 mb-3'>quedan $cantidad</p>
         <p class='text-primary fs-4 mb-3'>$$precio dólares</p>
         <a class='btn btn-dark btn-lg' href='../php/comprar.php?id=$id'>COMPRAR</a>
         "; ?>

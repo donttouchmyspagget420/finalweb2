@@ -1,6 +1,9 @@
 <?php
 include_once("../componentes/conf/conf.php");
 
+if (session_status() === PHP_SESSION_NONE) {
+  session_start();
+}
 $id_rol;
 $correo = $_SESSION['correo'];
 
